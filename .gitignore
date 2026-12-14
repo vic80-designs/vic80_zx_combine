@@ -1,0 +1,19 @@
+# Временные файлы компиляции ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+
+# Компоненты и зависимости, собираемые автоматически
+managed_components/
+dependencies.lock
+
+# Настройки среды разработки и кэш
+.vscode/
+.clangd
+.editorconfig
+.history/
+*.log
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
